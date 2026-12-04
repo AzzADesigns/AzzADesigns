@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="Caso JEDPA 2026: de cero a producción en una semana y media.">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050A15"/><stop offset="1" stop-color="#040812"/></linearGradient>
+  <clipPath id="frame"><rect width="1200" height="470" rx="18"/></clipPath>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="bigglow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<style>
+  .fade { opacity:0; animation: fadeUp .9s ease-out forwards; }
+  .plk { animation-name:twinkle; animation-timing-function:ease-in-out; animation-iteration-count:infinite; }
+  @keyframes fadeUp { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
+  @keyframes twinkle { 0%,100% { opacity:.12; } 50% { opacity:.9; } }
+  @keyframes rise { 0% { transform:translateY(0); opacity:0; } 15% { opacity:.8; } 100% { transform:translateY(-220px); opacity:0; } }
+  @media (prefers-reduced-motion: reduce) { * { animation:none !important; } .fade { opacity:1 !important; } }
+
+  .bar { transform-box:fill-box; transform-origin:left center; transform:scaleX(0); animation: grow 4.0s cubic-bezier(.4,0,.2,1) .6s forwards; }
+  @keyframes grow { to { transform:scaleX(1); } }
+  .ms { opacity:.25; animation: lit .4s ease-out forwards; }
+  @keyframes lit { to { opacity:1; } }
+  .ring { transform-box:fill-box; transform-origin:center; opacity:0; animation: rp 2.4s ease-out infinite; }
+  @keyframes rp { 0% { transform:scale(.6); opacity:.8; } 100% { transform:scale(2.6); opacity:0; } }
+  .head { animation: hd 4.0s cubic-bezier(.4,0,.2,1) .6s forwards; }
+  @keyframes hd { from { transform:translateX(0); } to { transform:translateX(980px); } }
+  .stat { opacity:0; animation: fadeUp .8s ease-out forwards; }
+</style>
+<g clip-path="url(#frame)">
+<rect width="1200" height="470" fill="url(#bg)"/>
+
+<defs><linearGradient id="barG" x1="0" x2="1"><stop offset="0" stop-color="#19D3F0"/><stop offset="1" stop-color="#7BE13A"/></linearGradient></defs>
+<circle class="plk" cx="601" cy="22" r="1" fill="#7FE9FF" style="animation-duration:5.3s;animation-delay:-0.5s"/><circle class="plk" cx="601" cy="25" r="1.2" fill="#7FE9FF" style="animation-duration:3.4s;animation-delay:-2.4s"/><circle class="plk" cx="108" cy="30" r="1.6" fill="#7BE13A" style="animation-duration:3.2s;animation-delay:-3.6s"/><circle class="plk" cx="330" cy="12" r="1" fill="#7FE9FF" style="animation-duration:5.3s;animation-delay:-3.0s"/><circle class="plk" cx="1146" cy="286" r="1.2" fill="#7FE9FF" style="animation-duration:5.3s;animation-delay:-2.0s"/><circle class="plk" cx="19" cy="325" r="1.2" fill="#7BE13A" style="animation-duration:3.3s;animation-delay:-0.4s"/><circle class="plk" cx="1128" cy="459" r="1.6" fill="#7FE9FF" style="animation-duration:4.3s;animation-delay:-0.7s"/><circle class="plk" cx="1187" cy="402" r="1" fill="#7FE9FF" style="animation-duration:6.0s;animation-delay:-2.5s"/>
+<g class="fade" style="animation-delay:.1s">
+  <text x="110" y="70" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" letter-spacing="5" fill="#8FA6C0">EVENTO DEPORTIVO NACIONAL · PERÚ</text>
+  <text x="108" y="118" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#EAF6FF">JEDPA <tspan fill="#7BE13A">2026</tspan></text>
+  <text x="110" y="150" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="18" fill="#8FA6C0">Lideré el sistema completo: diseño, desarrollo e infraestructura.</text>
+</g>
+<text x="110" y="242" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8FA6C0" text-anchor="middle" opacity="0">.</text>
+<line x1="110" x2="1090" y1="268" y2="268" stroke="#19D3F0" stroke-opacity=".15" stroke-width="6" stroke-linecap="round"/>
+<rect class="bar" x="110" y="265" width="980" height="6" rx="3" fill="url(#barG)" filter="url(#glow)"/>
+<g class="head"><circle cx="110" cy="268" r="6" fill="#fff" filter="url(#glow)"/></g>
+<g class="ms" style="animation-delay:0.60s">
+  <circle cx="110" cy="268" r="9" fill="#050A15" stroke="#19D3F0" stroke-width="3"/>
+  <circle cx="110" cy="268" r="4" fill="#19D3F0"/>
+  <line x1="110" x2="110" y1="254" y2="238" stroke="#19D3F0" stroke-opacity=".5"/>
+  <text x="110" y="210" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#EAF6FF">Diseño UX</text>
+  <text x="110" y="230" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#8FA6C0">paso a paso</text>
+</g><g class="ms" style="animation-delay:1.60s">
+  <circle cx="355" cy="268" r="9" fill="#050A15" stroke="#19D3F0" stroke-width="3"/>
+  <circle cx="355" cy="268" r="4" fill="#19D3F0"/>
+  <line x1="355" x2="355" y1="282" y2="298" stroke="#19D3F0" stroke-opacity=".5"/>
+  <text x="355" y="316" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#EAF6FF">Arquitectura</text>
+  <text x="355" y="336" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#8FA6C0">y base de datos</text>
+</g><g class="ms" style="animation-delay:2.60s">
+  <circle cx="600" cy="268" r="9" fill="#050A15" stroke="#19D3F0" stroke-width="3"/>
+  <circle cx="600" cy="268" r="4" fill="#19D3F0"/>
+  <line x1="600" x2="600" y1="254" y2="238" stroke="#19D3F0" stroke-opacity=".5"/>
+  <text x="600" y="210" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#EAF6FF">Permisos multinivel</text>
+  <text x="600" y="230" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#8FA6C0">y cargas masivas</text>
+</g><g class="ms" style="animation-delay:3.60s">
+  <circle cx="845" cy="268" r="9" fill="#050A15" stroke="#19D3F0" stroke-width="3"/>
+  <circle cx="845" cy="268" r="4" fill="#19D3F0"/>
+  <line x1="845" x2="845" y1="282" y2="298" stroke="#19D3F0" stroke-opacity=".5"/>
+  <text x="845" y="316" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#EAF6FF">Acreditación</text>
+  <text x="845" y="336" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#8FA6C0">por QR</text>
+</g><g class="ms" style="animation-delay:4.60s">
+  <circle cx="1090" cy="268" r="9" fill="#050A15" stroke="#7BE13A" stroke-width="3"/>
+  <circle cx="1090" cy="268" r="4" fill="#7BE13A"/>
+  <line x1="1090" x2="1090" y1="254" y2="238" stroke="#7BE13A" stroke-opacity=".5"/>
+  <text x="1090" y="210" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#EAF6FF">En</text>
+  <text x="1090" y="230" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#8FA6C0">producción</text>
+</g>
+<circle class="ring" cx="1090" cy="268" r="12" fill="none" stroke="#7BE13A" stroke-width="2" style="animation-delay:4.6s"/>
+<text x="110" y="360" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="2" fill="#8FA6C0" opacity=".0">.</text>
+<g class="stat" style="animation-delay:5.0s">
+  <rect x="110" y="368" width="310" height="70" rx="12" fill="#0B1726" stroke="#7BE13A" stroke-opacity=".3"/>
+  <text x="130" y="398" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="22" font-weight="800" fill="#7BE13A">1,5 semanas</text>
+  <text x="130" y="422" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#8FA6C0">de cero a producción</text>
+</g><g class="stat" style="animation-delay:5.3s">
+  <rect x="450" y="368" width="310" height="70" rx="12" fill="#0B1726" stroke="#19D3F0" stroke-opacity=".3"/>
+  <text x="470" y="398" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="22" font-weight="800" fill="#19D3F0">Paso a paso</text>
+  <text x="470" y="422" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#8FA6C0">operadores sin experiencia previa</text>
+</g><g class="stat" style="animation-delay:5.6s">
+  <rect x="790" y="368" width="310" height="70" rx="12" fill="#0B1726" stroke="#2FA8F5" stroke-opacity=".3"/>
+  <text x="810" y="398" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="22" font-weight="800" fill="#2FA8F5">QR + multinivel</text>
+  <text x="810" y="422" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#8FA6C0">acreditación y permisos</text>
+</g>
+
+</g>
+<rect x="0.5" y="0.5" width="1199" height="469" rx="18" fill="none" stroke="#19D3F0" stroke-opacity="0.18"/>
+</svg>

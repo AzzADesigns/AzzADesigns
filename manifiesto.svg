@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Las empresas no necesitan más líneas de código. Necesitan soluciones que transmitan confianza, les den control y hagan que su marca se note.">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A1626"/><stop offset="1" stop-color="#081221"/></linearGradient>
+  <clipPath id="frame"><rect width="1200" height="360" rx="18"/></clipPath>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="bigglow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<style>
+  .fade { opacity:0; animation: fadeUp .9s ease-out forwards; }
+  .plk { animation-name:twinkle; animation-timing-function:ease-in-out; animation-iteration-count:infinite; }
+  @keyframes fadeUp { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
+  @keyframes twinkle { 0%,100% { opacity:.12; } 50% { opacity:.9; } }
+  @keyframes rise { 0% { transform:translateY(0); opacity:0; } 15% { opacity:.8; } 100% { transform:translateY(-220px); opacity:0; } }
+  @media (prefers-reduced-motion: reduce) { * { animation:none !important; } .fade { opacity:1 !important; } }
+
+  .l1 { opacity:0; animation: fadeUp .8s ease-out .3s forwards; }
+  .l2 { opacity:0; animation: fadeUp .8s ease-out .9s forwards; }
+  .strike { stroke-dasharray:640; stroke-dashoffset:640; animation: strike .7s cubic-bezier(.7,0,.3,1) 2.1s forwards; }
+  .dim { animation: dim .6s ease-out 2.5s forwards; }
+  @keyframes strike { to { stroke-dashoffset:0; } }
+  @keyframes dim { to { fill-opacity:.35; } }
+  .l3 { opacity:0; animation: fadeUp .9s ease-out 3.1s forwards; }
+  .l4 { opacity:0; animation: fadeUp .9s ease-out 3.6s forwards; }
+  .sig { opacity:0; animation: fadeUp .9s ease-out 4.4s forwards; }
+  .q { animation: qp 5s ease-in-out infinite; }
+  @keyframes qp { 0%,100% { opacity:.08; } 50% { opacity:.16; } }
+</style>
+<g clip-path="url(#frame)">
+<rect width="1200" height="360" fill="url(#bg)"/>
+
+<circle class="plk" cx="816" cy="341" r="0.8" fill="#7FE9FF" style="animation-duration:6.3s;animation-delay:-0.5s"/><circle class="plk" cx="447" cy="27" r="0.8" fill="#7FE9FF" style="animation-duration:4.7s;animation-delay:-1.2s"/><circle class="plk" cx="820" cy="33" r="1" fill="#7FE9FF" style="animation-duration:5.2s;animation-delay:-0.7s"/><circle class="plk" cx="1177" cy="165" r="1" fill="#7FE9FF" style="animation-duration:5.3s;animation-delay:-3.2s"/><circle class="plk" cx="1129" cy="40" r="0.8" fill="#7BE13A" style="animation-duration:3.8s;animation-delay:-3.4s"/><circle class="plk" cx="871" cy="28" r="0.8" fill="#7BE13A" style="animation-duration:5.3s;animation-delay:-4.4s"/><circle class="plk" cx="978" cy="348" r="0.8" fill="#7FE9FF" style="animation-duration:5.9s;animation-delay:-1.5s"/><circle class="plk" cx="1191" cy="236" r="1.2" fill="#7BE13A" style="animation-duration:4.5s;animation-delay:-3.3s"/><circle class="plk" cx="54" cy="244" r="1.2" fill="#7FE9FF" style="animation-duration:5.4s;animation-delay:-2.5s"/>
+<text class="q" x="40" y="250" font-family="Georgia,serif" font-size="340" fill="#19D3F0">“</text>
+<g class="l1"><text x="120" y="96" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="38" font-weight="600" fill="#EAF6FF">Las empresas no necesitan</text></g>
+<g class="l2">
+  <text class="dim" x="120" y="146" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="38" font-weight="600" fill="#EAF6FF">más líneas de código.</text>
+  <line class="strike" x1="114" y1="133" x2="512" y2="133" stroke="#7BE13A" stroke-width="4" stroke-linecap="round"/>
+</g>
+<g class="l3"><text x="120" y="214" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="38" font-weight="600" fill="#EAF6FF">Necesitan soluciones que transmitan <tspan fill="#19D3F0">confianza</tspan>,</text></g>
+<g class="l4"><text x="120" y="262" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="38" font-weight="600" fill="#EAF6FF">les den <tspan fill="#19D3F0">control</tspan> y hagan que su marca <tspan fill="#7BE13A">se note</tspan>.</text></g>
+<g class="sig"><rect x="120" y="296" width="36" height="3" rx="1.5" fill="#7BE13A"/><text x="168" y="303" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" letter-spacing="2" fill="#8FA6C0">WALTER AZARIEL MORENO · +4,5 AÑOS CONSTRUYENDO</text></g>
+
+</g>
+<rect x="0.5" y="0.5" width="1199" height="359" rx="18" fill="none" stroke="#19D3F0" stroke-opacity="0.18"/>
+</svg>

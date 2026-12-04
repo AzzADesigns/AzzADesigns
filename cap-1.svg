@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Capítulo I: El origen — 200 metros">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A1626"/><stop offset="1" stop-color="#081221"/></linearGradient>
+  <clipPath id="frame"><rect width="1200" height="150" rx="18"/></clipPath>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="bigglow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<style>
+  .fade { opacity:0; animation: fadeUp .9s ease-out forwards; }
+  .plk { animation-name:twinkle; animation-timing-function:ease-in-out; animation-iteration-count:infinite; }
+  @keyframes fadeUp { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
+  @keyframes twinkle { 0%,100% { opacity:.12; } 50% { opacity:.9; } }
+  @keyframes rise { 0% { transform:translateY(0); opacity:0; } 15% { opacity:.8; } 100% { transform:translateY(-220px); opacity:0; } }
+  @media (prefers-reduced-motion: reduce) { * { animation:none !important; } .fade { opacity:1 !important; } }
+
+  .scan { animation: scan 6s linear infinite; }
+  @keyframes scan { from { transform:translateX(-300px); } to { transform:translateX(1500px); } }
+  .marker { animation: mk 2.4s ease-in-out infinite; }
+  @keyframes mk { 0%,100% { opacity:1; } 50% { opacity:.45; } }
+  .count { opacity:0; animation: fadeUp 1s ease-out .3s forwards; }
+  .line { stroke-dasharray:700; stroke-dashoffset:700; animation: draw 1.6s ease-out .2s forwards; }
+  @keyframes draw { to { stroke-dashoffset:0; } }
+</style>
+<g clip-path="url(#frame)">
+<rect width="1200" height="150" fill="url(#bg)"/>
+
+<defs><linearGradient id="scanG" x1="0" x2="1"><stop offset="0" stop-color="#19D3F0" stop-opacity="0"/><stop offset=".5" stop-color="#19D3F0" stop-opacity=".10"/><stop offset="1" stop-color="#19D3F0" stop-opacity="0"/></linearGradient></defs>
+<circle class="plk" cx="306" cy="125" r="1.6" fill="#7FE9FF" style="animation-duration:5.8s;animation-delay:-3.7s"/><circle class="plk" cx="895" cy="137" r="0.8" fill="#7BE13A" style="animation-duration:3.5s;animation-delay:-3.7s"/><circle class="plk" cx="547" cy="20" r="1" fill="#7FE9FF" style="animation-duration:3.9s;animation-delay:-4.2s"/><circle class="plk" cx="425" cy="53" r="1" fill="#7FE9FF" style="animation-duration:6.6s;animation-delay:-1.9s"/><circle class="plk" cx="847" cy="61" r="1.6" fill="#7FE9FF" style="animation-duration:5.2s;animation-delay:-4.5s"/><circle class="plk" cx="776" cy="49" r="0.8" fill="#7FE9FF" style="animation-duration:3.0s;animation-delay:-2.0s"/><circle class="plk" cx="1167" cy="49" r="1" fill="#7FE9FF" style="animation-duration:6.4s;animation-delay:-4.6s"/><circle class="plk" cx="493" cy="122" r="1.6" fill="#7FE9FF" style="animation-duration:5.5s;animation-delay:-3.8s"/><circle class="plk" cx="115" cy="71" r="1.2" fill="#7BE13A" style="animation-duration:5.4s;animation-delay:-2.6s"/><circle class="plk" cx="711" cy="100" r="1.6" fill="#7FE9FF" style="animation-duration:6.0s;animation-delay:-4.1s"/><circle class="plk" cx="622" cy="119" r="1.2" fill="#7FE9FF" style="animation-duration:6.4s;animation-delay:-4.5s"/><circle class="plk" cx="903" cy="139" r="1.6" fill="#7BE13A" style="animation-duration:4.0s;animation-delay:-0.3s"/><circle class="plk" cx="677" cy="50" r="0.8" fill="#7FE9FF" style="animation-duration:5.8s;animation-delay:-0.6s"/><circle class="plk" cx="111" cy="64" r="1.2" fill="#7BE13A" style="animation-duration:5.5s;animation-delay:-3.3s"/><circle class="plk" cx="1171" cy="99" r="1.2" fill="#7FE9FF" style="animation-duration:3.1s;animation-delay:-0.6s"/><circle class="plk" cx="402" cy="142" r="0.8" fill="#7BE13A" style="animation-duration:5.4s;animation-delay:-0.2s"/><circle class="plk" cx="221" cy="110" r="1" fill="#7BE13A" style="animation-duration:6.9s;animation-delay:-3.2s"/><circle class="plk" cx="1124" cy="17" r="1.6" fill="#7FE9FF" style="animation-duration:3.2s;animation-delay:-2.4s"/><circle class="plk" cx="104" cy="58" r="1" fill="#7FE9FF" style="animation-duration:3.4s;animation-delay:-0.7s"/><circle class="plk" cx="192" cy="39" r="1.2" fill="#7FE9FF" style="animation-duration:5.8s;animation-delay:-3.7s"/><circle class="plk" cx="83" cy="117" r="1.6" fill="#7FE9FF" style="animation-duration:4.4s;animation-delay:-2.3s"/><circle class="plk" cx="405" cy="72" r="1.6" fill="#7FE9FF" style="animation-duration:6.3s;animation-delay:-4.1s"/><circle class="plk" cx="166" cy="76" r="1.6" fill="#7FE9FF" style="animation-duration:6.4s;animation-delay:-0.5s"/><circle class="plk" cx="474" cy="20" r="1.6" fill="#7FE9FF" style="animation-duration:3.0s;animation-delay:-4.0s"/><circle class="plk" cx="85" cy="14" r="1.2" fill="#7FE9FF" style="animation-duration:4.6s;animation-delay:-3.3s"/><circle class="plk" cx="457" cy="84" r="0.8" fill="#7FE9FF" style="animation-duration:6.3s;animation-delay:-1.8s"/>
+<rect class="scan" x="0" y="0" width="260" height="150" fill="url(#scanG)"/>
+<g class="fade" style="animation-delay:.05s">
+  <text x="60" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" letter-spacing="5" fill="#19D3F0">CAPÍTULO I  ·  ZONA DE LUZ</text>
+  <text x="58" y="106" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#EAF6FF" letter-spacing="-1">El origen</text>
+</g>
+<line class="line" x1="60" y1="126" x2="760" y2="126" stroke="#7BE13A" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"/>
+<g class="count">
+  <text x="1080" y="70" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="40" font-weight="700" fill="#7BE13A">−200 m</text>
+  <text x="1080" y="100" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" letter-spacing="3" fill="#8FA6C0">PROFUNDIDAD</text>
+</g>
+<line x1="1112" x2="1112" y1="28" y2="122" stroke="#19D3F0" stroke-opacity=".35"/>
+<line x1="1112" x2="1124" y1="28.0" y2="28.0" stroke="#19D3F0" stroke-opacity=".35"/><line x1="1112" x2="1120" y1="37.4" y2="37.4" stroke="#19D3F0" stroke-opacity=".35"/><line x1="1112" x2="1124" y1="46.8" y2="46.8" stroke="#19D3F0" stroke-opacity=".35"/><line x1="1112" x2="1120" y1="56.2" y2="56.2" stroke="#19D3F0" stroke-opacity=".35"/><line x1="1112" x2="1124" y1="65.6" y2="65.6" stroke="#19D3F0" stroke-opacity=".35"/><line x1="1112" x2="1120" y1="75.0" y2="75.0" stroke="#19D3F0" stroke-opacity=".35"/><line x1="1112" x2="1124" y1="84.4" y2="84.4" stroke="#19D3F0" stroke-opacity=".35"/><line x1="1112" x2="1120" y1="93.8" y2="93.8" stroke="#19D3F0" stroke-opacity=".35"/><line x1="1112" x2="1124" y1="103.2" y2="103.2" stroke="#19D3F0" stroke-opacity=".35"/><line x1="1112" x2="1120" y1="112.6" y2="112.6" stroke="#19D3F0" stroke-opacity=".35"/><line x1="1112" x2="1124" y1="122.0" y2="122.0" stroke="#19D3F0" stroke-opacity=".35"/>
+<g class="marker"><circle cx="1112" cy="81.5" r="5" fill="#7BE13A" filter="url(#glow)"/><line x1="1100" x2="1124" y1="81.5" y2="81.5" stroke="#7BE13A"/></g>
+
+</g>
+<rect x="0.5" y="0.5" width="1199" height="149" rx="18" fill="none" stroke="#19D3F0" stroke-opacity="0.18"/>
+</svg>
